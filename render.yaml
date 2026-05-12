@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: cli-vault
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    disk:
+      name: vault-data
+      mountPath: /data
+      sizeGB: 1

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#080808"/>
+  <rect width="512" height="512" rx="96" fill="url(#g)"/>
+  <defs>
+    <radialGradient id="g" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#1a1508"/>
+      <stop offset="100%" stop-color="#080808"/>
+    </radialGradient>
+  </defs>
+  <text x="256" y="340" font-family="Georgia, serif" font-size="280" font-weight="bold"
+        text-anchor="middle" fill="#C9A84C" letter-spacing="-10">V</text>
+  <rect x="80" y="380" width="352" height="3" rx="2" fill="#C9A84C" opacity="0.4"/>
+</svg>
